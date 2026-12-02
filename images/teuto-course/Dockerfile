@@ -1,4 +1,4 @@
-FROM archlinux:multilib-devel@sha256:c82eff9dbc25b4c24276e04e69662f585da769edd195af525276dc1efe7fc568
+FROM archlinux:multilib-devel@sha256:25c6de412be06738e69a5348aa55b2dd39db11974b947a094e158be9118c3870
 LABEL MAINTAINER="teuto.net"
 LABEL version="1.0"
 LABEL description="A small image with necessary tools for the k8s course"
