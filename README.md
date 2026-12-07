@@ -21,6 +21,7 @@ Published versions of these images are available on [GitHub Container Registry](
 | [teutonet/teuto-course](https://github.com/teutonet/oci-images/pkgs/container/oci-images%2Fteuto-course) | amd64 |
 | [teutonet/cnpg](https://github.com/teutonet/oci-images/pkgs/container/oci-images%2Fcnpg) | amd64 |
 | [teutonet/actions-runner](https://github.com/teutonet/oci-images/pkgs/container/oci-images%2Factions-runner) | amd64 |
+| [teutonet/gnupg](https://github.com/teutonet/oci-images/pkgs/container/oci-images%2Fgnupg) | amd64, arm64 |
 
 ## Usage
 

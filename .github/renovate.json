@@ -15,6 +15,13 @@
     {
       "matchDepTypes": ["devDependencies"],
       "automerge": true
+    },
+    {
+      "description": "A new Alpine minor also needs the repology repository of the gnupg pin changed",
+      "matchFileNames": ["images/gnupg/Dockerfile"],
+      "matchDepNames": ["alpine"],
+      "matchUpdateTypes": ["minor"],
+      "automerge": false
     }
   ],
   "platformAutomerge": true
