@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.4](https://github.com/teutonet/oci-images/compare/actions-runner-v1.2.3...actions-runner-v1.2.4) (2026-12-09)
+
+
+### Miscellaneous Chores
+
+* **deps:** update archlinux:multilib-devel docker digest to 3d8a373 ([#481](https://github.com/teutonet/oci-images/issues/481)) ([127216b](https://github.com/teutonet/oci-images/commit/127216b3f2a3a2351d0d93dbdb76b0f8ce4ec9ba))
+* **deps:** update dependency actions/runner to v2.338.2 ([#488](https://github.com/teutonet/oci-images/issues/488)) ([74f9d62](https://github.com/teutonet/oci-images/commit/74f9d6272041dad43d68444ca343244d0e495f8a))
+
 ## [1.2.3](https://github.com/teutonet/oci-images/compare/actions-runner-v1.2.2...actions-runner-v1.2.3) (2026-10-21)
 
 
