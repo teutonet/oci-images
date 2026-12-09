@@ -44,6 +44,10 @@
     },
     "images/actions-runner": {
       "package-name": "actions-runner"
+    },
+    "images/gnupg": {
+      "package-name": "gnupg",
+      "initial-version": "1.0.0"
     }
   }
 }
