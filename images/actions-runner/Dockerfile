@@ -1,4 +1,4 @@
-FROM archlinux:multilib-devel@sha256:c82eff9dbc25b4c24276e04e69662f585da769edd195af525276dc1efe7fc568
+FROM archlinux:multilib-devel@sha256:835bf0c09642645ef81691e074c9e39e0e5de3cbd0f248be8c3468e841747638
 
 RUN pacman -Syyu --noconfirm && \
     pacman-db-upgrade && \
